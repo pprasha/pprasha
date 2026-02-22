@@ -14,6 +14,7 @@ Electrical and Computer Engineering student with a focus on robotics, autonomous
 * **Project:** Developed AI-driven solutions for petroleum engineering challenges, focusing on data efficiency and predictive modeling.
 
 ### **CAEE Hackathon – The Moose Team**
+* **Achievement:** Placed in the **Top 3**.
 * **Project:** Collaborated on interdisciplinary engineering solutions involving civil, architectural, and environmental data integration.
 ---
 
