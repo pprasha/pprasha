@@ -1,40 +1,34 @@
 ## Hi there 👋
 
-# Puranjay Prashanth | Embedded Systems & Software Engineering
-**University of Texas at Austin | Electrical and Computer Engineering Honors**
+# Puranjay Prashanth
+**The University of Texas at Austin · Electrical and Computer Engineering Honors · expected May 2028**
 
-Electrical and Computer Engineering student with a focus on robotics, autonomous systems, and scalable software architecture. Experience spans NASA instrumentation, high-concurrency robotics at CogniEdge.ai, and award-winning AI implementations in energy sectors.
-
----
-
-## 🏆 Hackathon & Research Successes
-
-### **Prosper Petroleum Engineering (PGE) AI Hackathon**
-* **Achievement:** Placed in the **Top 5**.
-* **Project:** Developed AI-driven solutions for petroleum engineering challenges, focusing on data efficiency and predictive modeling.
-
-### **CAEE Hackathon – The Moose Team**
-* **Achievement:** Placed in the **Top 3**.
-* **Project:** Collaborated on interdisciplinary engineering solutions involving civil, architectural, and environmental data integration.
----
-
-## 💻 Technical Projects
-
-### **QR Boxes Inventory Tracking System**
-* **Stack:** Python, FastAPI, PostgreSQL, Docker, Kubernetes, OCI, React JS[cite: 3].
-* **Description:** Full-stack prototype for inventory tracking using barcode and QR code technologies[cite: 3].
-
-### **Medicine Reminder System**
-* **Tech:** ESP32, C++, Real-Time Clock, OLED Display.
-* **Feature:** Created customized software for **Over-the-Air (OTA)** remote updates.
-
-### **Prosper ISD Communication Application**
-* **Stack:** React JS, Firebase, HTML/CSS, JavaScript.
-* **Impact:** Facilitated communication for **30,000+ users** regarding schedules and emergency notifications.
+I build hardware and start companies. I built a display for NASA's Lunar Terrain Vehicle at Johnson Space Center, co-founded Project UCode, a nonprofit that has taught 4,000+ students to code, and co-founded TerraSyn. Now I'm building something new in hardware and software.
 
 ---
 
-## 🧰 Technical Skills
+## 🛠️ Selected work
+
+### **EdgeKey display, NASA Johnson Space Center (summer 2024)**
+Designed, built and validated the EdgeKey display unit for the Lunar Terrain Vehicle (KiCad, Fusion 360, 3D printing, custom circuitry).
+
+### **Medicine Reminder**
+* **Tech:** ESP32, C++, real-time clock, OLED display.
+* **Feature:** Wi-Fi reminders with over-the-air (OTA) updates; hand-soldered prototype, then a case and a custom circuit board.
+
+### **Robot handoffs**
+ROS 2 state machines and CUDA vision on NVIDIA Orin that let robots hand work to each other.
+
+### **Lane keeping, EcoCAR (UT Austin)**
+Data and sensor lead; lane keeping on the team's vehicle with C++, Simulink and dSPACE.
+
+### **Hackathons**
+* **Energy AI Hackathon (2026):** oil production forecasting.
+* **AirStack:** plans how to pack emergency supplies into a helicopter.
+
+---
+
+## 🧰 Technical skills
 
 | Category | Tools & Languages |
 | :--- | :--- |
@@ -45,8 +39,7 @@ Electrical and Computer Engineering student with a focus on robotics, autonomous
 
 ---
 
-## 🔗 Connect & Explore
-- **Portfolio:** [puranjayp.com](https://puranjayp.com) 
-- **GitHub:** [@pprasha](https://github.com/pprasha) 
-- **LinkedIn:** [puranjay-prashanth](https://linkedin.com/in/puranjay-prashanth) 
-- **Email:** puranjay@utexas.edu 
+## 🔗 Connect
+- **Website:** [puranjayp.com](https://www.puranjayp.com)
+- **LinkedIn:** [puranjay-prashanth](https://linkedin.com/in/puranjay-prashanth)
+- **Email:** puranjay@utexas.edu
